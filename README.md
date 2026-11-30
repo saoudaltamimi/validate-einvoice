@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: saoudaltamimi/validate-einvoice@v0.1.0
+      - uses: saoudaltamimi/validate-einvoice@v1
         with:
           files: |
             fixtures/**/*.xml
