@@ -7,7 +7,7 @@ inputs:
     description: "Files or glob patterns, space or newline separated (e.g. 'invoices/**/*.xml')"
     required: true
   mode:
-    description: "'online' (official validators via valifakt.com, free, unlimited), 'offline' (nothing uploaded), or 'online-fallback' (offline if the API is unreachable)"
+    description: "'online' (official validators via valifakt.com, free, rate-limited per minute), 'offline' (nothing uploaded), or 'online-fallback' (offline if the API is unreachable)"
     default: "online"
   fail-on-warnings:
     description: "Fail the step on warnings too"

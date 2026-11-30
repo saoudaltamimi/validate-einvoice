@@ -5,8 +5,9 @@ Peppol BIS 3.0, KSeF FA(3) and PINT-AE** – with the official validators (KoSIT
 CEN EN 16931 and Peppol Schematron, Polish Ministry of Finance XSD) through the free Valifakt API.
 Each failing rule becomes an annotation on the file, and a summary table is added to the job.
 
-Validation is **free and unlimited**, no account or API key needed. Use `mode: offline` if invoice files
-must not leave the runner.
+Online validation is **free** and needs no account or API key. It is rate-limited per minute (per IP address), so a
+large batch can get HTTP 429. Use `mode: offline` if invoice files must not leave the runner, or `online-fallback` to
+fall back to the offline checks when the API is unavailable.
 
 ```yaml
 name: e-invoices
