@@ -2,7 +2,7 @@ name: test
 on: [push, pull_request]
 jobs:
   valid:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: ./
@@ -10,13 +10,13 @@ jobs:
         with: { files: "tests/*.xml", mode: offline }
       - run: test "${{ steps.v.outputs.result }}" = valid
   online:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: ./
         with: { files: "tests/*.xml" }
   invalid-fails:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - run: sed 's#<cbc:TaxInclusiveAmount currencyID="EUR">[0-9.]*#<cbc:TaxInclusiveAmount currencyID="EUR">1.00#' tests/xrechnung-ubl.xml > tests/bad.xml
