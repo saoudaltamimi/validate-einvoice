@@ -20,7 +20,7 @@ inputs:
     default: "https://valifakt.com"
   cli-version:
     description: "valifakt-cli release to install from github.com/saoudaltamimi/valifakt-cli (tag without the v)"
-    default: "0.1.1"
+    default: "0.1.2"
   python-version:
     description: "Python used to run the CLI"
     default: "3.12"

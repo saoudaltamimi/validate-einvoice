@@ -33,7 +33,7 @@ jobs:
 | `fail-on-warnings` | `false` | Fail on warnings too |
 | `api-key` | – | Optional Pro/Office key (`${{ secrets.VALIFAKT_API_KEY }}`); not needed for validation |
 | `api-url` | `https://valifakt.com` | |
-| `cli-version` | `0.1.1` | [`valifakt-cli`](https://github.com/saoudaltamimi/valifakt-cli) release, installed from GitHub |
+| `cli-version` | `0.1.2` | [`valifakt-cli`](https://github.com/saoudaltamimi/valifakt-cli) release, installed from GitHub |
 
 Output `result`: `valid` or `invalid`.
 
